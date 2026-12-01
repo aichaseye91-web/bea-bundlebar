@@ -1,0 +1,50 @@
+{
+  "name": "Bea Bundle Bar",
+  "subtitle": "Hair · Dakar",
+  "tagline": "Tissages et perruques en cheveux humains",
+  "delivery": "Livraison à Dakar en 24 à 48 h",
+  "cta": "Découvrir la boutique",
+  "announcement": "Livraison offerte dès 100 000 FCFA ✨",
+  "accent": "#e9a6cf",
+  "deliveryFee": 2000,
+  "whatsapp": "+221 778893040",
+  "instagram": "",
+  "tiktok": "",
+  "categories": [
+    "Tissages",
+    "Perruques",
+    "Entretien"
+  ],
+  "heroImages": [
+    "/uploads/1796151728766-81e0fc91.jpg"
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Body Wave 22\"",
+      "price": 30000,
+      "category": "Tissages",
+      "description": "Cheveux humains vierges, ondulation naturelle. 1paquet.",
+      "badge": "Best-seller",
+      "image": "/uploads/1796152183943-bca7a65f.jpg"
+    },
+    {
+      "id": "p2",
+      "name": "Straight Silky 26\"",
+      "price": 25000,
+      "category": "Tissages",
+      "description": "Lisse soyeux, brillance naturelle. 1 paquet.",
+      "badge": "Best-seller",
+      "image": "/uploads/1796152226745-12316fcb.jpg"
+    },
+    {
+      "id": "p3",
+      "name": "Lace Frontal Deep Wave",
+      "price": 30000,
+      "category": "Perruques",
+      "description": "Lace HD 13x4, densité 180 %, prête à porter.",
+      "badge": "Nouveau",
+      "image": "/uploads/1796152269663-08db53fd.jpg"
+    }
+  ]
+}
